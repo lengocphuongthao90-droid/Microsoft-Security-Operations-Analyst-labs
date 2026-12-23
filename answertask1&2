@@ -15,3 +15,12 @@ Verify the endpoint appears in Device Inventory
 5-15 min
 Return to security.microsoft.com and open Assets > Devices (or run the official Defender detection test script on the device to verify alert delivery).
 Verification: The computer's hostname appears in Device Inventory with an Active sensor health state, and Total increases from 0 to 1
+----------
+run cmd 
+cmd.exe /c "WindowsDefenderATPOnboardingScript.cmd"
+open administration blue screen 
+Start-Process powershell -Verb RunAs
+test alert run script
+New-Item -ItemType Directory -Force -Path "C:\test-MDATP-test" | Out-Null; (New-Object System.Net.WebClient).DownloadFile('http://127.0.0.1/1.exe', 'C:\test-MDATP-test\invoice.exe'); Start-Process 'C:\test-MDATP-test\invoice.exe'
+-----
+when the local destop connected ther device inventory turn to be 1
