@@ -1,0 +1,17 @@
+To set up Endpoint (onboard a Windows device so it reports into Defender and triggers those notifications), follow the steps below using a standard Windows 10/11 test machine.
+
+1
+Download the local onboarding script
+2 min
+In the left navigation of the Microsoft Defender portal, go to Assets > Devices and click Onboard (or go to Endpoint security > Device management > Onboarding), select Windows 10 and 11 as the operating system, choose Local Script as the deployment method, and click Download onboarding package.
+Verification: A .zip file (for example, WindowsDefenderATPOnboardingPackage.zip) downloads to your computer containing a .cmd script.
+2
+Extract and run the script on the Windows endpoint
+3 min
+Copy the .zip file to the target Windows device, extract the .cmd file into a local folder (such as C:\Temp), open Command Prompt as Administrator, navigate to that folder, and run the .cmd file, typing Y when prompted to confirm.
+Verification: The Command Prompt displays Successfully onboarded machine to Microsoft Defender for Endpoint without access or network errors.
+3
+Verify the endpoint appears in Device Inventory
+5-15 min
+Return to security.microsoft.com and open Assets > Devices (or run the official Defender detection test script on the device to verify alert delivery).
+Verification: The computer's hostname appears in Device Inventory with an Active sensor health state, and Total increases from 0 to 1
