@@ -1,0 +1,59 @@
+Task 2: Apply Microsoft Defender for Office 365 preset security policies
+In this task, you’ll assign preset security policies for Exchange Online Protection (EOP) and Microsoft Defender for Office 365 in the Microsoft 365 security portal.
+
+Sign in to WIN1 virtual machine as Admin using the provided credentials.
+
+Open Microsoft Edge browser and navigate to Microsoft Defender XDR at https://security.microsoft.com.
+
+In the Sign in dialog box, copy, and paste in the tenant Email account for the admin username provided by your lab hosting provider and then select Next.
+
+In the Enter password dialog box, copy, and paste in the admin’s tenant password provided by your lab hosting provider and then select Sign in.
+
+Note: You may be prompted to enter the Temporary Access Pass (TAP) instead of a password..
+
+If shown, close the Microsoft Defender XDR quick tour pop-up window. Hint: Later in this lab, you’ll need to wait until the Defender workspace is provisioned, you can take this time to navigate through the guided tours to learn more about Microsoft Defender XDR.
+
+From the navigation menu, expand the Email & Collaboration section, and select Policies & rules.
+
+On the Policy & rules dashboard, select Threat policies.
+
+On the Threat policies dashboard, select Preset Security Policies.
+
+Note: If you receive the message “Client Error - Error when getting bip rule” select OK to continue. The error is due to the hydration status of your tenant at Office 365 which is not enabled by default.
+
+Note: If you receive the message “Client Error - An error occurred when retrieving preset security policies. Please try again later.” select OK to continue. Refresh your browser using Ctrl+F5.
+
+On the Learn about preset security policies pop-out page, select Close.
+
+Under Standard protection, select Manage protection settings. Hint: If you see this option grayed out, refresh your browser using Ctrl+F5.
+
+In the Apply Exchange Online Protection section, select Specific recipients and under Domains start writing your tenant’s domain name, select it, and then select Next.
+
+Hint: Your tenant’s domain name is the same name that you have for your admin account, it might be something like WWLx######.onmicrosoft.com. Notice that this configuration applies policies for anti-spam, outbound spam filter, anti-malware, anti-phishing.
+
+In the Apply Defender for Office 365 protection section, apply the same configuration as the previous step and select Next. Notice that this configuration applies policies for anti-phishing, Safe Attachments, Safe Links.
+
+In the Impersonation protection section, select Next four times (4x) to continue.
+
+In the Policy mode section, make sure the Turn on the policy when finished radio button is selected, and then select Next.
+
+Read the content under Review and confirm your changes and select Confirm to apply the changes and then select Done to finish.
+
+Note: If you receive the message “The URI ‘https://outlook.office365.com/psws/service.svc/AntiPhishPolicy’ is not valid for PUT operation. The URI must point to a single resource for PUT operations.” just select OK and then select Cancel to return to the main page. You will see that Standard protection is on option enabled.
+
+Under Strict protection, select Manage protection settings. Hint: Strict protection is found under “Email & Collaboration - Policies & rules - Threat policies - Preset security policies”.
+
+In the Apply Exchange Online Protection, select Specific recipients and under Groups start writing Leadership, select it, and then select Next. Notice that this configuration applies policies for anti-spam, outbound spam filter, anti-malware, anti-phishing.
+
+In the Apply Defender for Office 365 protection section, apply the same configuration as the previous step and select Next. Notice that this configuration applies policies for anti-phishing, Safe Attachments, Safe Links.
+-
+
+In the Impersonation protection section, select Next four times (4x) to continue.
+
+In the Policy mode section, make sure the Turn on the policy when finished radio button is selected, and then select Next.
+
+Read the content under Review and confirm your changes and select Confirm to apply the changes and then select Done to finish.
+
+Note: If you receive the message “The URI ‘https://outlook.office365.com/psws/service.svc/AntiPhishPolicy’ is not valid for PUT operation. The URI must point to a single resource for PUT operations.” just select OK and then select Cancel to return to the main page. You will see the Strict protection is on option enabled.
+------
+
